@@ -1,16 +1,16 @@
-## Hi there 👋
+ # Hi 👋 I'm Rehan
+🎓 MCA (AI & ML) Student
 
-<!--
-**rehancodes037/rehancodes037** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 Learning AI & Machine Learning
+💻 Python | C | Git | GitHub
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- C and C++ Programming
+- Git & GitHub
+- Web developer 
+- Artificial Intelligence (AI)
+-  Machine Learning (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Project
+🚀 AI Project Journey
